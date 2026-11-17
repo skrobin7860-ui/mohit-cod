@@ -1,0 +1,6 @@
+{
+  "name": "Mohit COD",
+  "description": "Production Shopify Cash on Delivery (COD) form builder, multi-store order management, and Meta Pixel + Conversions API tracking platform for Indian D2C merchants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
